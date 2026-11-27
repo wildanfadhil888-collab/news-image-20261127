@@ -204,7 +204,7 @@ def main():
     d.line([(MARGIN, y), (W - MARGIN, y)], fill=BLACK, width=2)
     f_foot = font(SANS, 13)
     foot = ("All events happened or were first reported on Friday 27 November 2026  |  "
-            "Sources: NYT, BBC, Reuters, Guardian, AP, DW")
+            "Sources: NYT, BBC, Reuters, Guardian, AP, DW, Newstalk ZB")
     fw = d.textlength(foot, font=f_foot)
     d.text(((W - fw) / 2, y + 8), foot, font=f_foot, fill=GREY)
 
